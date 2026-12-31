@@ -54,106 +54,125 @@
 
 <main id="contenu" tabindex="-1">
 
-<!-- Hero et approche -->
-<section class="hero cadre" id="haut">
-  <h1>Je conçois des parcours clairs et je fais tourner ce qu’il y a derrière.</h1>
-  <p class="intro">Product Designer et Product Ops à Lyon, je travaille sur une application de visites audioguidées : plus de 200 villes à structurer, tester et distribuer. Ancien professeur de Lettres, j’en ai gardé un réflexe : hiérarchiser l’information, la simplifier et bien l’écrire.</p>
-
-  <div class="approche" id="approche">
-    <fieldset class="selecteur">
-      <legend>Lire mon approche côté</legend>
-      <div class="onglets">
-        <input type="radio" name="lecture" id="lecture-design" value="design" checked>
-        <label for="lecture-design">Product Design</label>
-        <input type="radio" name="lecture" id="lecture-ops" value="ops">
-        <label for="lecture-ops">Product Ops / Chef de projet</label>
-      </div>
-    </fieldset>
-
-    <div class="lectures">
-      <div class="rang rang-intro">
-        <span class="fait" aria-hidden="true"></span>
-        <div class="lecture">
-          <p data-lecture="design">Je pars du terrain et des vrais contenus, puis je mets en forme.</p>
-          <p data-lecture="ops">Je fais le lien entre les utilisateurs, les équipes techniques et les prestataires, jusqu’à la vérification en ligne.</p>
+<!-- Accueil : l'endroit et l'envers -->
+<section class="une" id="haut">
+  <svg class="trace" aria-hidden="true" focusable="false"><path/><circle/><circle/></svg>
+  <div class="cadre une-grille">
+    <div class="une-texte">
+      <h1><span class="h-endroit">Je conçois des parcours clairs</span> <span class="h-envers">et je fais tourner ce qu’il y a derrière.</span></h1>
+      <p class="une-intro">Product Designer et Product Ops à Lyon, je travaille sur une application de visites audioguidées : plus de 200 villes à structurer, tester et distribuer. Ancien professeur de Lettres, j’en ai gardé un réflexe : hiérarchiser l’information, la simplifier et bien l’écrire.</p>
+      <fieldset class="bascule" id="approche">
+        <legend>Lire mon approche côté</legend>
+        <div class="onglets">
+          <input type="radio" name="lecture" id="lecture-design" value="design" checked>
+          <label for="lecture-design">Product Design</label>
+          <input type="radio" name="lecture" id="lecture-ops" value="ops">
+          <label for="lecture-ops">Product Ops / Chef de projet</label>
         </div>
-      </div>
-      <div class="rang">
-        <h2 class="fait">Je teste l’application dans la rue.</h2>
-        <div class="lecture">
-          <p data-lecture="design">Un guidage qui traverse les bâtiments ne se remarque qu’en marchant. C’est là que je juge une interface.</p>
-          <p data-lecture="ops">Bêta-test avec 7 testeurs, puis recette en autonomie : comptes rendus, suivi des correctifs, tests de non-régression.</p>
+      </fieldset>
+    </div>
+    <div class="scene" role="img" aria-label="Illustration : une étape de visite vue sur le téléphone du voyageur et, au dos, la même étape telle qu’elle est structurée dans le CMS.">
+      <div class="appareil" aria-hidden="true">
+        <div class="face face-avant">
+          <div class="f-plan"><svg viewBox="0 0 300 510" preserveAspectRatio="xMidYMid slice" focusable="false"><path class="s-ilot" d="M-74 -58L-14 -62L-2 -3L-66 -4ZM-66 13L-2 14L-5 70L-59 64ZM-59 81L-5 87L-16 140L-69 132ZM-69 149L-16 157L-10 208L-74 204ZM-74 221L-10 225L-1 277L-62 279ZM-62 296L-1 294L-9 350L-61 357ZM-61 374L-9 367L-16 426L-73 434ZM-73 451L-16 443L-6 504L-71 508ZM-71 525L-6 521L-1 580L-59 578ZM3 -62L68 -70L74 -10L15 -3ZM15 14L74 7L63 68L12 70ZM12 87L63 85L60 144L1 140ZM1 157L60 161L72 215L7 208ZM7 225L72 232L72 284L16 277ZM16 294L72 301L60 352L8 350ZM8 367L60 369L63 422L1 426ZM1 443L63 439L74 497L11 504ZM11 521L74 514L68 574L16 580ZM85 -70L149 -69L144 -15L91 -10ZM91 7L144 2L134 60L80 68ZM80 85L134 77L141 138L77 144ZM77 161L141 155L149 215L89 215ZM89 232L149 232L140 289L89 284ZM89 301L140 306L134 359L77 352ZM77 369L134 376L145 427L80 422ZM80 439L145 444L148 496L91 497ZM91 514L148 513L136 568L85 574ZM166 -69L224 -62L212 -11L161 -15ZM161 2L212 6L210 58L151 60ZM151 77L210 75L222 131L158 138ZM158 155L222 148L221 208L166 215ZM151 376L214 379L224 434L162 427ZM162 444L224 451L217 503L165 496ZM165 513L217 520L209 571L153 568ZM241 -62L293 -58L284 -3L229 -11ZM229 6L284 14L292 65L227 58ZM227 75L292 82L299 133L239 131ZM239 148L299 150L289 204L238 208ZM238 225L289 221L284 278L226 286ZM226 303L284 295L296 355L231 362ZM231 379L296 372L298 433L241 434ZM241 451L298 450L286 508L234 503ZM234 520L286 525L287 579L226 571ZM310 -58L362 -64L361 -3L301 -3ZM301 14L361 14L373 71L309 65ZM309 82L373 88L371 141L316 133ZM316 150L371 158L359 209L306 204ZM306 221L359 226L364 278L301 278ZM301 295L364 295L374 350L313 355ZM313 372L374 367L367 425L315 433ZM315 450L367 442L359 503L303 508ZM303 525L359 520L368 580L304 579Z"/><path class="s-trace" d="M-20 216L-1 216L80 224L158 224L142 368L222 370L233 443L71 431L83 505V540"/><circle class="s-stop" cx="222" cy="370" r="9"/><circle class="s-stop" cx="71" cy="431" r="9"/><circle class="s-ici" cx="158" cy="224" r="23"/><text class="s-num" x="158" y="232">3</text><circle class="s-entree" cx="-1" cy="216" r="1"/></svg></div>
+          <div class="f-fiche"><span>Étape 3</span><b>Place Bellecour</b><i class="f-son"><em></em></i></div>
         </div>
-      </div>
-      <div class="rang">
-        <h2 class="fait">Je structure le catalogue.</h2>
-        <div class="lecture">
-          <p data-lecture="design">Villes, circuits, points d’intérêt : l’ordre des contenus décide de ce que le voyageur comprend. C’est de l’architecture de l’information.</p>
-          <p data-lecture="ops">Champs, types de contenu et relations dans Strapi. Le catalogue est passé de 5 à plus de 200 villes.</p>
-        </div>
-      </div>
-      <div class="rang">
-        <h2 class="fait">Je lis les tickets du support.</h2>
-        <div class="lecture">
-          <p data-lecture="design">Chaque ticket montre un endroit où l’interface n’a pas été comprise. J’en tire des améliorations, par ordre de priorité.</p>
-          <p data-lecture="ops">Je sépare l’incompréhension d’usage de l’anomalie technique, puis je documente ce qui doit être corrigé.</p>
-        </div>
-      </div>
-      <div class="rang">
-        <h2 class="fait">Je travaille avec l’IA.</h2>
-        <div class="lecture">
-          <p data-lecture="design">Plus de 200 trailers vidéo, un par ville, dans un même style et un même format vertical.</p>
-          <p data-lecture="ops">Des workflows avec Claude pour recontacter les utilisateurs dans leur langue et classer leurs réponses.</p>
+        <div class="face face-dos">
+          <p class="d-titre">Point d’intérêt</p>
+          <dl>
+            <div><dt>Ville</dt><dd>Lyon</dd></div>
+            <div><dt>Circuit, ordre</dt><dd>3</dd></div>
+            <div><dt>Nom</dt><dd>Place Bellecour</dd></div>
+            <div><dt>Coordonnées</dt><dd class="mono">45.7578, 4.8320</dd></div>
+            <div><dt>Audio</dt><dd class="d-langues"><span>FR</span><span>EN</span><span>ES</span></dd></div>
+            <div><dt>Tracé</dt><dd>vérifié dans la rue</dd></div>
+          </dl>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Repères chiffrés -->
-<section class="bande creme" id="reperes" aria-labelledby="titre-reperes">
+<!-- Approche -->
+<section class="approche2">
   <div class="cadre">
-    <h2 class="titre" id="titre-reperes">Quelques repères</h2>
-    <dl class="reperes">
-      <div><dt>+120 000</dt><dd>utilisateurs inscrits sur l’application Ryo</dd><dd class="periode">octobre 2026</dd></div>
-      <div><dt>+200</dt><dd>villes structurées dans le CMS, contre 5 au départ</dd><dd class="periode">octobre 2026</dd></div>
-      <div><dt>+400</dt><dd>réservations par mois en moyenne sur les plateformes de voyage (OTA)</dd><dd class="periode">de mars à septembre 2026</dd></div>
-      <div><dt>+1 000</dt><dd>pages sur le site WordPress que j’ai piloté, jusqu’à 200 000 visiteurs par mois</dd><dd class="periode">2024 – 2025</dd></div>
-    </dl>
+    <div class="double these"><p data-lecture="design">Je pars du terrain et des vrais contenus, puis je mets en forme.</p><p data-lecture="ops">Je fais le lien entre les utilisateurs, les équipes techniques et les prestataires, jusqu’à la vérification en ligne.</p></div>
+    <div class="faits2"><div class="fait"><h2>Je teste l’application dans la rue.</h2><div class="double"><p data-lecture="design">Un guidage qui traverse les bâtiments ne se remarque qu’en marchant. C’est là que je juge une interface.</p><p data-lecture="ops">Bêta-test avec 7 testeurs, puis recette en autonomie : comptes rendus, suivi des correctifs, tests de non-régression.</p></div></div><div class="fait"><h2>Je structure le catalogue.</h2><div class="double"><p data-lecture="design">Villes, circuits, points d’intérêt : l’ordre des contenus décide de ce que le voyageur comprend. C’est de l’architecture de l’information.</p><p data-lecture="ops">Champs, types de contenu et relations dans Strapi. Le catalogue est passé de 5 à plus de 200 villes.</p></div></div><div class="fait"><h2>Je lis les tickets du support.</h2><div class="double"><p data-lecture="design">Chaque ticket montre un endroit où l’interface n’a pas été comprise. J’en tire des améliorations, par ordre de priorité.</p><p data-lecture="ops">Je sépare l’incompréhension d’usage de l’anomalie technique, puis je documente ce qui doit être corrigé.</p></div></div><div class="fait"><h2>Je travaille avec l’IA.</h2><div class="double"><p data-lecture="design">Plus de 200 trailers vidéo, un par ville, dans un même style et un même format vertical.</p><p data-lecture="ops">Des workflows avec Claude pour recontacter les utilisateurs dans leur langue et classer leurs réponses.</p></div></div></div>
   </div>
 </section>
 
 <!-- Projets -->
-<section class="bande" id="projets" aria-labelledby="titre-projets">
-  <div class="cadre">
-    <h2 class="titre" id="titre-projets">Projets</h2>
-    <p class="chapeau">Un produit en ligne, un projet de formation et un fichier Figma.</p>
-    <div class="cartes">
-      <article class="carte carte-large">
-        <div class="carte-visuel"><svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path class="s-ilot" d="M-100 -81L-21 -88L-2 -4L-86 -6ZM-86 20L-2 22L-7 101L-74 90ZM-74 116L-7 127L-25 199L-92 187ZM-92 213L-25 225L-15 295L-98 289ZM-98 315L-15 321L-0 393L-79 397ZM-79 423L-0 419L-14 498L-77 509ZM-77 535L-14 524L-26 608L-97 620ZM5 -88L90 -100L99 -15L24 -4ZM24 22L99 11L81 97L19 101ZM19 127L81 123L76 205L1 199ZM1 225L76 231L96 307L11 295ZM11 321L96 333L96 404L26 393ZM26 419L96 430L76 500L12 498ZM12 524L76 526L81 601L0 608ZM116 -100L199 -99L191 -23L125 -15ZM125 11L191 3L174 85L107 97ZM107 123L174 111L186 196L102 205ZM102 231L186 222L200 307L122 307ZM122 333L200 333L185 413L122 404ZM122 430L185 439L175 513L102 500ZM102 526L175 539L192 609L107 601ZM225 -99L299 -87L280 -17L217 -23ZM217 3L280 9L277 81L200 85ZM200 111L277 107L296 185L212 196ZM212 222L296 211L295 295L226 307ZM226 333L295 321L276 407L211 413ZM211 439L276 433L282 517L201 513ZM201 539L282 543L300 620L218 609ZM325 -87L390 -81L374 -5L306 -17ZM306 9L374 21L387 92L303 81ZM303 107L387 118L400 188L322 185ZM322 211L400 214L383 289L321 295ZM321 321L383 315L375 395L302 407ZM302 433L375 421L394 506L308 517ZM308 543L394 532L397 618L326 620ZM416 -81L479 -90L478 -5L400 -5ZM400 21L478 21L497 101L413 92ZM413 118L497 127L494 201L426 188ZM409 315L475 323L484 394L401 395ZM401 421L484 420L500 497L420 506ZM420 532L500 523L487 605L423 618ZM505 -90L574 -101L589 -17L504 -5ZM504 21L589 9L600 95L523 101ZM523 127L600 121L582 205L520 201ZM501 323L576 334L595 406L510 394ZM510 420L595 432L596 502L526 497ZM526 523L596 528L577 601L513 605ZM600 -101L679 -97L698 -23L615 -17ZM615 9L698 3L692 83L626 95ZM626 121L692 109L675 194L608 205ZM608 231L675 220L685 306L602 308ZM602 334L685 332L700 413L621 406ZM621 432L700 439L686 515L622 502ZM622 528L686 541L674 611L603 601ZM705 -97L790 -85L799 -15L724 -23ZM724 3L799 11L781 82L718 83ZM718 109L781 108L776 185L701 194ZM701 220L776 211L796 293L711 306ZM711 332L796 319L795 405L726 413ZM726 439L795 431L776 516L712 515ZM712 541L776 542L781 621L700 611ZM816 -85L899 -81L891 -4L825 -15ZM825 11L891 22L874 94L807 82ZM807 108L874 120L886 190L802 185ZM802 211L886 216L900 289L822 293ZM822 319L900 315L885 394L821 405ZM821 431L885 420L875 504L802 516ZM802 542L875 530L893 616L807 621ZM925 -81L999 -92L980 -6L917 -4ZM917 22L980 20L977 101L900 94ZM900 120L977 127L997 203L912 190ZM912 216L997 229L994 299L926 289ZM926 315L994 325L975 396L911 394ZM911 420L975 422L983 497L901 504ZM901 530L983 523L1000 604L919 616Z"/><path class="s-trace" d="M109 417L109 320L213 320L187 98L400 105L413 201L595 218L589 321L698 319L713 426L808 418"/><g class="s-stop"><circle cx="109" cy="417" r="13"/><circle cx="213" cy="320" r="13"/><circle cx="187" cy="98" r="13"/><circle cx="413" cy="201" r="13"/><circle cx="589" cy="321" r="13"/><circle cx="808" cy="418" r="13"/></g></svg></div>
-        <div class="carte-texte">
-          <h3><a href="#projet-ryo">Ryo (ex-Navaway) : produit, ops et IA à l’échelle</a></h3>
-          <p>Structurer, tester et distribuer le catalogue d’une application de visites passée de 5 à plus de 200 villes.</p>
-          <span class="lien" aria-hidden="true">Lire l’étude de cas</span>
-        </div>
-      </article>
-      <article class="carte">
-        <div class="carte-visuel"><svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g transform="translate(72 56)"><rect class="s-cadre" width="136" height="270" rx="16"/><rect class="s-v" x="14" y="18" width="22" height="8" rx="2"/><path class="s-l" d="M106 19h16M106 25h16"/><rect class="s-lav" x="14" y="42" width="108" height="92"/><path class="s-l" d="M14 152h84M14 166h62"/><rect class="s-v" x="14" y="186" width="108" height="24" rx="3"/><path class="s-l" d="M14 230h108M14 244h70"/></g><g transform="translate(232 34)"><rect class="s-cadre" width="136" height="270" rx="16"/><rect class="s-v" x="14" y="18" width="22" height="8" rx="2"/><path class="s-l" d="M106 19h16M106 25h16"/><rect class="s-ligne" x="14" y="46" width="108" height="26" rx="3"/><path class="s-l" d="M26 59h46"/><rect class="s-ligne" x="14" y="82" width="108" height="26" rx="3"/><path class="s-l" d="M26 95h63"/><rect class="s-ligne" x="14" y="118" width="108" height="26" rx="3"/><path class="s-l" d="M26 131h46"/><rect class="s-ligne" x="14" y="154" width="108" height="26" rx="3"/><path class="s-l" d="M26 167h63"/><rect class="s-ligne" x="14" y="190" width="108" height="26" rx="3"/><path class="s-l" d="M26 203h46"/></g><g transform="translate(392 56)"><rect class="s-cadre" width="136" height="270" rx="16"/><rect class="s-v" x="14" y="18" width="22" height="8" rx="2"/><path class="s-l" d="M106 19h16M106 25h16"/><path class="s-l" d="M14 46h52"/><rect class="s-lav" x="14" y="60" width="50" height="68"/><rect class="s-lav" x="72" y="60" width="50" height="68"/><rect class="s-lav" x="14" y="138" width="108" height="72"/><path class="s-l" d="M14 228h84M14 242h48"/></g></svg></div>
-        <div class="carte-texte">
-          <h3><a href="#projet-rat-creve">Le Rat Crevé : identité et boutique en ligne à prix libre</a></h3>
-          <p>Une marque et une boutique mobile pour un·e artiste qui vend ses linogravures à prix libre.</p>
-          <span class="lien" aria-hidden="true">Lire l’étude de cas</span>
-        </div>
-      </article>
-      <article class="carte">
-        <div class="carte-visuel"><svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><g transform="translate(88 42)"><rect class="s-cadre" width="196" height="278"/><rect class="s-lav" x="1" y="1" width="62" height="276"/><circle class="s-v" cx="32" cy="36" r="15"/><path class="s-l" d="M14 66h36M20 76h24"/><path class="s-t" d="M12 94h26"/><rect class="s-pill" x="12" y="104" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="104" width="20" height="8" rx="4"/><rect class="s-pill" x="12" y="117" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="117" width="20" height="8" rx="4"/><rect class="s-pill" x="12" y="130" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="130" width="20" height="8" rx="4"/><path class="s-t" d="M12 158h30"/><path class="s-l" d="M12 172h38M12 182h30M12 192h36"/><path class="s-t" d="M12 214h26"/><path class="s-l" d="M12 228h38M12 238h28"/><path class="s-t" d="M78 26h46"/><path class="s-l" d="M78 40h104M78 50h87M78 60h100"/><path class="s-t" d="M78 86h72"/><path class="s-l" d="M78 100h104M78 110h73M78 120h100"/><path class="s-t" d="M78 146h52"/><path class="s-l" d="M78 160h104M78 170h82M78 180h100"/><path class="s-t" d="M78 206h62"/><path class="s-l" d="M78 220h104M78 230h68M78 240h100"/></g><g transform="translate(316 42)"><rect class="s-cadre" width="196" height="278"/><rect class="s-lav" x="1" y="1" width="62" height="276"/><circle class="s-v" cx="32" cy="36" r="15"/><path class="s-l" d="M14 66h36M20 76h24"/><path class="s-t" d="M12 94h26"/><rect class="s-pill" x="12" y="104" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="104" width="20" height="8" rx="4"/><rect class="s-pill" x="12" y="117" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="117" width="20" height="8" rx="4"/><rect class="s-pill" x="12" y="130" width="20" height="8" rx="4"/><rect class="s-pill" x="36" y="130" width="20" height="8" rx="4"/><path class="s-t" d="M12 158h30"/><path class="s-l" d="M12 172h38M12 182h30M12 192h36"/><path class="s-t" d="M12 214h26"/><path class="s-l" d="M12 228h38M12 238h28"/><path class="s-t" d="M78 26h46"/><path class="s-l" d="M78 40h104M78 50h87M78 60h100"/><path class="s-t" d="M78 74h78"/><path class="s-l" d="M78 88h104M78 98h85M78 108h100"/><path class="s-t" d="M78 138h60"/><path class="s-l" d="M78 152h104M78 162h90M78 172h100"/><path class="s-t" d="M78 214h48"/><path class="s-l" d="M78 228h104M78 238h83M78 248h100"/></g></svg></div>
-        <div class="carte-texte">
-          <h3><a href="#projet-cv">Le CV comme produit : un fichier Figma, plusieurs versions</a></h3>
-          <p>Un CV construit comme une interface, pour le mettre à jour et le décliner sans tout réaligner.</p>
-          <span class="lien" aria-hidden="true">Lire l’étude de cas</span>
-        </div>
-      </article>
+<section id="projets" aria-labelledby="titre-projets">
+  <h2 class="sr" id="titre-projets">Projets</h2>
+  <article class="projet p-ryo">
+    <div class="cadre projet-grille">
+      <div class="projet-texte">
+        <h3><a href="#projet-ryo"><span class="p-nom">Ryo <span class="insecable">(ex-Navaway)</span><span class="sr"> : </span></span><span class="p-suite">produit, ops et IA à l’échelle</span></a></h3>
+        <p>Structurer, tester et distribuer le catalogue d’une application de visites passée de 5 à plus de 200 villes.</p>
+        <p class="p-credit">Design de l’application : agence partenaire.</p><span class="p-lien" aria-hidden="true">Lire l’étude de cas</span>
+      </div>
+      <div class="projet-faces">
+        <div class="p-endroit"><img src="assets/accueil-ryo.webp" width="714" height="864" alt="Trois écrans de l’application Ryo : fiche d’un circuit à Lyon, préparation et carte de la visite"></div>
+        <dl class="p-envers" aria-hidden="true">
+        <div><dt>Rôle</dt><dd>Product Ops, contenus, recette et distribution</dd></div>
+        <div><dt>Période</dt><dd>depuis septembre 2024</dd></div>
+        <div><dt>Avec</dt><dd>une agence de développement et un alternant webmaster que j’ai recruté et formé</dd></div>
+        <div><dt>Outils</dt><dd>Strapi, Zendesk, RevenueCat, Viator, Bókun, Claude, Magnific AI, Filmora</dd></div>
+      </dl>
+      </div>
     </div>
+  </article>
+
+  <article class="projet p-rat">
+    <div class="cadre projet-grille">
+      <div class="projet-texte">
+        <h3><a href="#projet-rat-creve"><span class="p-nom">Le Rat Crevé<span class="sr"> : </span></span><span class="p-suite">identité et boutique en ligne à prix libre</span></a></h3>
+        <p>Une marque et une boutique pour un·e artiste qui vend ses linogravures à prix libre.</p>
+        <span class="p-lien" aria-hidden="true">Lire l’étude de cas</span>
+      </div>
+      <div class="projet-faces">
+        <div class="p-endroit"><img class="r-site" src="assets/rat-creve-site.webp" width="1440" height="900" alt="La page d’accueil du site Le Rat Crevé sur ordinateur" loading="lazy"><span class="r-tel"><img src="assets/rat-creve-panier.webp" width="780" height="1688" alt="Le panier sur téléphone, où l’acheteur fixe son prix" loading="lazy"></span></div>
+        <dl class="p-envers" aria-hidden="true">
+        <div><dt>Cadre</dt><dd>projet de formation à la Wild Code School, puis site réel</dd></div>
+        <div><dt>Rôle</dt><dd>UX, UI et identité visuelle</dd></div>
+        <div><dt>Livrables</dt><dd>logo vectorisé, maquettes, prototype interactif, site</dd></div>
+        <div><dt>Outils</dt><dd>Figma, Illustrator, Claude</dd></div>
+      </dl>
+      </div>
+    </div>
+  </article>
+
+  <article class="projet p-cv">
+    <div class="cadre projet-grille">
+      <div class="projet-texte">
+        <h3><a href="#projet-cv"><span class="p-nom">Le CV comme produit<span class="sr"> : </span></span><span class="p-suite">un fichier Figma, plusieurs versions</span></a></h3>
+        <p>Un CV construit comme une interface, pour le mettre à jour et le décliner sans tout réaligner.</p>
+        <span class="p-lien" aria-hidden="true">Lire l’étude de cas</span>
+      </div>
+      <div class="projet-faces">
+        <div class="p-endroit"><img src="assets/carte-cv-design.webp" width="900" height="1274" alt="Le CV Product Designer" loading="lazy"><img src="assets/carte-cv-ops.webp" width="900" height="1274" alt="Le CV Chef de projet" loading="lazy"></div>
+        <dl class="p-envers" aria-hidden="true">
+        <div><dt>Cadre</dt><dd>projet personnel</dd></div>
+        <div><dt>Rôle</dt><dd>conception, rédaction et organisation du fichier</dd></div>
+        <div><dt>Livrables</dt><dd>deux CV d’une page issus de la même structure</dd></div>
+        <div><dt>Outils</dt><dd>Figma</dd></div>
+      </dl>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- Repères chiffrés -->
+<section class="chiffres" id="reperes" aria-labelledby="titre-reperes">
+  <div class="cadre">
+    <h2 class="sr" id="titre-reperes">Quelques repères</h2>
+    <dl>
+      <div><dt>+120 000</dt><dd>utilisateurs inscrits sur l’application Ryo<span class="periode">octobre 2026</span></dd></div>
+      <div><dt>+200</dt><dd>villes structurées dans le CMS, contre 5 au départ<span class="periode">octobre 2026</span></dd></div>
+      <div><dt>+400</dt><dd>réservations par mois en moyenne sur les plateformes de voyage (OTA)<span class="periode">de mars à septembre 2026</span></dd></div>
+      <div><dt>+1 000</dt><dd>pages sur le site WordPress que j’ai piloté, jusqu’à 200 000 visiteurs par mois<span class="periode">2024 – 2025</span></dd></div>
+    </dl>
   </div>
 </section>
 
@@ -163,57 +182,27 @@
     <h2 class="titre" id="titre-experience">Expérience</h2>
     <div class="parcours">
       <div class="lieu"><h3>Ryo (ex-Navaway)</h3><p>startup travel tech, Lyon</p></div>
-      <article class="poste">
-        <p class="periode">Depuis décembre 2025</p>
-        <div>
-          <h4>Digital Sales, Distribution &amp; Operations Manager, CDI</h4>
-          <p>Poste créé à la fin de mon alternance.</p>
-          <ul>
+      <article class="poste"><div class="poste-tete"><p class="periode">Depuis décembre 2025</p><h4>Digital Sales, Distribution &amp; Operations Manager, CDI</h4><p>Poste créé à la fin de mon alternance.</p></div><ul>
             <li><b>Recette :</b> pilotage du bêta-test terrain, tests de non-régression, suivi des correctifs avec l’agence de développement.</li>
             <li><b>Catalogue :</b> structuration des contenus dans Strapi, plus de 200 villes et plus de 15 000 médias.</li>
             <li><b>Distribution :</b> mise en ligne du catalogue sur Viator et Bókun, paramétrage API et mapping des données.</li>
             <li><b>Retours utilisateurs :</b> analyse des tickets Zendesk et du churn, workflows avec Claude.</li>
             <li><b>Encadrement :</b> recrutement et formation d’un alternant webmaster, coordination de son travail.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="poste">
-        <p class="periode">Septembre 2024 – novembre 2025</p>
-        <div>
-          <h4>Webmaster / Gestion des contenus, alternance</h4>
-          <ul>
+          </ul></article>
+      <article class="poste"><div class="poste-tete"><p class="periode">Septembre 2024 – novembre 2025</p><h4>Webmaster / Gestion des contenus, alternance</h4></div><ul>
             <li>Pilotage d’un site WordPress de plus de 1 000 pages, jusqu’à 200 000 visiteurs par mois.</li>
             <li>Mise en page harmonisée sur plus de 200 pages villes, sur mobile et ordinateur.</li>
             <li>Suivi des anomalies dans Redmine et déploiement de l’affiliation (GetYourGuide, Booking.com).</li>
-          </ul>
-        </div>
-      </article>
+          </ul></article>
 
       <div class="lieu"><h3>Éducation nationale</h3><p>académies de Strasbourg et de Lyon</p></div>
-      <article class="poste">
-        <p class="periode">2020 – 2023</p>
-        <div>
-          <h4>Professeur de Français, contractuel</h4>
-          <ul>
+      <article class="poste"><div class="poste-tete"><p class="periode">2020 – 2023</p><h4>Professeur de Français, contractuel</h4></div><ul>
             <li>Structurer une notion complexe et l’expliquer pas à pas : un socle pour l’UX et la rédaction de spécifications.</li>
             <li>Adapter le discours à chaque public : un atout pour l’UX writing et l’animation de réunions.</li>
-          </ul>
-        </div>
-      </article>
+          </ul></article>
 
       <div class="lieu"><h3>Formations</h3></div>
-      <article class="poste">
-        <p class="periode">2024 – 2025</p>
-        <div><h4>Formation Concepteur Designer UI (UI/UX), en alternance</h4><p>Wild Code School</p></div>
-      </article>
-      <article class="poste">
-        <p class="periode">2023 – 2024</p>
-        <div><h4>Formation web et multimédia, certification ICDL Marketing numérique (2024)</h4><p>CCI Pro Lyon</p></div>
-      </article>
-      <article class="poste">
-        <p class="periode">2014 – 2017</p>
-        <div><h4>Licence Lettres modernes</h4><p>Université Jean Moulin Lyon 3</p></div>
-      </article>
+      <div class="formations"><article><p class="periode">2024 – 2025</p><h4>Formation Concepteur Designer UI (UI/UX), en alternance</h4><p>Wild Code School</p></article><article><p class="periode">2023 – 2024</p><h4>Formation web et multimédia, certification ICDL Marketing numérique (2024)</h4><p>CCI Pro Lyon</p></article><article><p class="periode">2014 – 2017</p><h4>Licence Lettres modernes</h4><p>Université Jean Moulin Lyon 3</p></article></div>
     </div>
   </div>
 </section>
@@ -251,15 +240,12 @@
 </main>
 
 <!-- Contact et pied de page -->
-<footer class="bande creme" id="contact" aria-labelledby="titre-contact">
+<footer class="fin" id="contact" aria-labelledby="titre-contact">
   <div class="cadre">
-    <h2 class="titre" id="titre-contact">Contact</h2>
+    <h2 class="sr" id="titre-contact">Contact</h2>
     <p class="chapeau">Une question sur un projet, une envie d’échanger ? Écrivez-moi, je réponds par e-mail.</p>
-    <p class="adresse">
-      <a class="bouton bouton-plein" href="mailto:lp.georges@proton.me">lp.georges@proton.me</a>
-      <button class="bouton copier" type="button" data-copie="lp.georges@proton.me">Copier l’adresse</button>
-      <span class="copie-ok" role="status"></span>
-    </p>
+    <p class="grande-adresse"><a href="mailto:lp.georges@proton.me">lp.georges<wbr>@proton.me</a></p>
+    <p class="adresse"><button class="bouton copier" type="button" data-copie="lp.georges@proton.me">Copier l’adresse</button><span class="copie-ok" role="status"></span></p>
     <ul class="liens">
       <li><a href="https://www.linkedin.com/in/georges-lopes-digital" rel="me noopener">LinkedIn</a></li>
       <li><a href="assets/CV_Product_Designer_Georges_Lopes.pdf" download>CV Product Designer (PDF)</a></li>
@@ -348,10 +334,10 @@
     <div class="ouverture">
       <p class="chapo">Le Rat Crevé est le pseudonyme d’un·e artiste de mon entourage, qui pratique la linogravure. Je lui ai proposé de concevoir sa boutique en ligne, avec une contrainte de départ : chaque acheteur choisit le prix qu’il paie.</p>
       <dl class="fiche">
-        <div><dt>Cadre</dt><dd>projet de formation, Wild Code School</dd></div>
+        <div><dt>Cadre</dt><dd>projet de formation à la Wild Code School, puis site réel</dd></div>
         <div><dt>Rôle</dt><dd>UX, UI et identité visuelle</dd></div>
-        <div><dt>Livrables</dt><dd>logo vectorisé, maquettes haute fidélité, prototype interactif</dd></div>
-        <div><dt>Outils</dt><dd>Figma, Illustrator</dd></div>
+        <div><dt>Livrables</dt><dd>logo vectorisé, maquettes, prototype interactif, site</dd></div>
+        <div><dt>Outils</dt><dd>Figma, Illustrator, Claude</dd></div>
       </dl>
     </div>
     <figure class="image"><div class="cadre-image" style="aspect-ratio:1600/1000"><span class="a-venir">Visuel à venir</span><img src="assets/rat-creve-ecrans.png" width="1600" height="1000" alt="Trois écrans mobiles de la boutique : accueil, menu et galerie" loading="lazy" decoding="async"></div><figcaption>Accueil, menu et galerie sur mobile.</figcaption></figure>
@@ -381,8 +367,13 @@
       <figure class="image"><div class="cadre-image" style="aspect-ratio:1600/1200"><span class="a-venir">Visuel à venir</span><img src="assets/rat-creve-prototype.png" width="1600" height="1200" alt="Vue Figma des écrans reliés par les interactions du prototype" loading="lazy" decoding="async"></div><figcaption>Le prototype dans Figma.</figcaption></figure>
     </div></section>
 
+    <section><h3>De la maquette au site</h3><div>
+      <p>J’ai repris mes maquettes et je les ai fait développer avec Claude, en pilotant les choix écran par écran. Le site couvre le mobile et l’ordinateur. Sur la page d’une œuvre, chacun fixe son prix, puis envoie sa demande depuis le panier.</p>
+      <figure class="image"><div class="cadre-image" style="aspect-ratio:1440/900"><span class="a-venir">Visuel à venir</span><img src="assets/rat-creve-site.webp" width="1440" height="900" alt="Page d&#x27;accueil du site Le Rat Crevé sur ordinateur" loading="lazy" decoding="async"></div><figcaption>L’accueil du site, sur ordinateur.</figcaption></figure>
+    </div></section>
+
     <section><h3>Résultat</h3><div>
-      <p>L’artiste dispose d’un prototype interactif et d’un logo vectorisé, une base concrète pour développer sa boutique.</p>
+      <p>La boutique existe : galerie, pages d’œuvres, panier à prix libre et formulaires. Elle est en phase de test avec l’artiste, avant son ouverture.</p>
     </div></section>
 
     <aside class="retiens"><h3>Ce que j’en retiens</h3><p>Un modèle de vente inhabituel se joue dans les détails : chaque écran doit expliquer et rassurer.</p></aside>
@@ -424,5 +415,8 @@
     <p class="suite"><a href="#projet-ryo" data-suite><span>Étude suivante</span><b>Ryo</b></a></p>
   </article>
 </dialog>
+<div class="dock" hidden>
+  <button type="button" data-vers="design">Product Design</button><button type="button" data-vers="ops">Product Ops</button>
+</div>
 </body>
 </html>
