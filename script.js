@@ -110,6 +110,7 @@
   var etudes = $$('dialog.etude');
   var ouverteDepuisLaPage = false;
   var declencheur = null;
+  var auClavier = false;
 
   function etudeDemandee() {
     return etudes.find(function (d) { return '#' + d.id === location.hash; });
@@ -127,7 +128,7 @@
       var lien = declencheur;
       declencheur = null;
       if (lien) setTimeout(function () {
-        if (document.activeElement === document.body) lien.focus({ preventScroll: true });
+        if (document.activeElement === document.body) lien.focus({ preventScroll: true, focusVisible: auClavier });
       }, 60);
     }
   }
@@ -146,6 +147,7 @@
       if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       ouverteDepuisLaPage = true;
       declencheur = a;
+      auClavier = e.detail === 0;
     });
   });
   $$('a[data-suite]').forEach(function (a) {
